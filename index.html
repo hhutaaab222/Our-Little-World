@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#D98FA6">
+    <meta name="description" content="Наш маленький мир.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Our World">
+    <meta name="color-scheme" content="light">
+
+    <title>Our Little World</title>
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="./icons/icon-192.png">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <header class="topbar">
+
+            <a href="#home" class="brand">
+                <span class="brand-icon">♡</span>
+                <span>our little world</span>
+            </a>
+
+            <button class="settings-button" data-view="settings" aria-label="Настройки" type="button">
+                ⚙
+            </button>
+
+        </header>
+
+        <main class="main-content">
+
+            <section id="home" class="page active">
+
+                <div class="welcome">
+
+                    <p class="eyebrow">A LITTLE PLACE FOR YOU</p>
+
+                    <h1>Our Little World</h1>
+
+                    <p class="welcome-description">
+                        Здесь всегда есть место,
+                        где можно просто быть собой.
+                    </p>
+
+                </div>
+
+                <section class="counter-card">
+
+                    <div class="flower-decoration" aria-hidden="true">✿</div>
+
+                    <p class="card-label">НАША МАЛЕНЬКАЯ ИСТОРИЯ</p>
+
+                    <div class="heart">♡</div>
+
+                    <div class="counter">
+                        <span id="days-count">—</span>
+                    </div>
+
+                    <h2>дней вместе</h2>
+
+                    <p class="counter-description">
+                        И каждый из них особенный.
+                    </p>
+
+                    <div class="counter-date">
+                        <span>Наша история началась</span>
+                        <strong id="start-date">Дата ещё не установлена</strong>
+                    </div>
+
+                    <button id="set-date-button" class="date-button" type="button">
+                        Выбрать дату
+                    </button>
+
+                </section>
+
+                <section class="message-card">
+
+                    <span class="message-icon">♡</span>
+
+                    <h2>Немного тепла для тебя</h2>
+
+                    <p>
+                        Ты не обязана каждый день
+                        быть сильной.
+                        Иногда достаточно просто быть.
+                    </p>
+
+                    <span class="message-signature">С любовью ♡</span>
+
+                </section>
+
+                <section class="quick-access">
+
+                    <h2>Твой маленький мир</h2>
+
+                    <div class="quick-grid">
+
+                        <button class="quick-card" data-view="messages" type="button">
+                            <span>💌</span>
+                            <strong>Мои письма</strong>
+                            <small>Немного любви</small>
+                        </button>
+
+                        <button class="quick-card" data-view="diary" type="button">
+                            <span>🌷</span>
+                            <strong>Мой дневник</strong>
+                            <small>Маленькие победы</small>
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <section id="messages" class="page">
+
+                <div class="page-heading">
+
+                    <p class="eyebrow">LETTERS FROM THE HEART</p>
+
+                    <h1>Мои письма</h1>
+
+                    <p>
+                        Маленькие конверты с большими чувствами.
+                        Открывай их тогда, когда захочется.
+                    </p>
+
+                </div>
+
+                <div class="letters-intro">
+                    <span class="letters-intro-icon">♡</span>
+                    <p>
+                        Я оставил здесь немного тепла
+                        для разных моментов твоей жизни.
+                    </p>
+                </div>
+
+                <div id="messages-list" class="letters-grid"></div>
+
+                <button id="add-message-button" class="primary-button" type="button">
+                    + Добавить письмо
+                </button>
+
+                <div id="letter-viewer" class="letter-viewer" hidden>
+
+                    <div class="letter-viewer-content">
+
+                        <button id="close-letter-button" class="letter-close-button" type="button"
+                            aria-label="Закрыть письмо">
+                            ×
+                        </button>
+
+                        <div class="opened-letter">
+
+                            <div class="opened-letter-decoration">♡</div>
+
+                            <p id="opened-letter-category" class="eyebrow"></p>
+
+                            <h2 id="opened-letter-title"></h2>
+
+                            <div class="opened-letter-divider"></div>
+
+                            <p id="opened-letter-text" class="opened-letter-text"></p>
+
+                            <span class="opened-letter-signature">С любовью ♡</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section id="diary" class="page">
+
+                <div class="page-heading">
+
+                    <p class="eyebrow">YOUR LITTLE ACHIEVEMENTS</p>
+
+                    <h1>Мой дневник</h1>
+
+                    <p>
+                        Здесь важны даже самые
+                        маленькие победы.
+                    </p>
+
+                </div>
+
+                <div class="diary-card">
+
+                    <label for="diary-title">Название записи</label>
+
+                    <input id="diary-title" type="text" placeholder="Сегодня я..." maxlength="100">
+
+                    <label for="diary-content">Расскажи о своём дне</label>
+
+                    <textarea id="diary-content" placeholder="Даже маленькая победа имеет значение..." rows="5"
+                        maxlength="3000"></textarea>
+
+                    <button id="save-diary-button" class="primary-button" type="button">
+                        Сохранить запись ♡
+                    </button>
+
+                </div>
+
+                <div id="diary-list"></div>
+
+            </section>
+
+            <section id="settings" class="page">
+
+                <div class="page-heading">
+
+                    <p class="eyebrow">MAKE IT YOURS</p>
+
+                    <h1>Настройки</h1>
+
+                    <p>Настрой свой маленький мир.</p>
+
+                </div>
+
+                <div class="settings-card">
+
+                    <h2>Наша дата</h2>
+
+                    <label for="relationship-date">Дата начала отношений</label>
+
+                    <input id="relationship-date" type="date">
+
+                    <button id="save-date-button" class="primary-button" type="button">
+                        Сохранить дату
+                    </button>
+
+                </div>
+
+                <div class="settings-card">
+
+                    <h2>О приложении</h2>
+
+                    <p>Our Little World</p>
+
+                    <small>Маленький мир, созданный с любовью. ♡</small>
+
+                    <p>Version 1.0.0</p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <nav class="bottom-nav" aria-label="Главная навигация">
+
+            <button class="nav-item active" data-view="home" type="button">
+                <span>⌂</span>
+                <small>Главная</small>
+            </button>
+
+            <button class="nav-item" data-view="messages" type="button">
+                <span>♡</span>
+                <small>Письма</small>
+            </button>
+
+            <button class="nav-item" data-view="diary" type="button">
+                <span>✿</span>
+                <small>Дневник</small>
+            </button>
+
+            <button class="nav-item" data-view="settings" type="button">
+                <span>⚙</span>
+                <small>Настройки</small>
+            </button>
+
+        </nav>
+
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+:root {
+    color-scheme: light;
+
+    --theme-background: #FCEEF2;
+    --theme-surface: #FFF9FA;
+    --theme-primary: #D98FA6;
+    --theme-primary-dark: #BC718B;
+    --theme-text: #59464D;
+    --theme-text-light: #A38C94;
+    --theme-border: #F1DDE3;
+}
+
+[data-theme="rose"] {
+    --theme-background: #FCEEF2;
+    --theme-surface: #FFF9FA;
+    --theme-primary: #D98FA6;
+    --theme-primary-dark: #BC718B;
+    --theme-text: #59464D;
+    --theme-text-light: #A38C94;
+    --theme-border: #F1DDE3;
+}
+
+[data-theme="cream"] {
+    --theme-background: #F7F0E7;
+    --theme-surface: #FFFCF7;
+    --theme-primary: #C99D91;
+    --theme-primary-dark: #A87970;
+    --theme-text: #594C45;
+    --theme-text-light: #A4968D;
+    --theme-border: #EDE1D5;
+}
+
+[data-theme="lavender"] {
+    --theme-background: #F2EFF8;
+    --theme-surface: #FBF9FF;
+    --theme-primary: #A99ACD;
+    --theme-primary-dark: #8877B3;
+    --theme-text: #50485F;
+    --theme-text-light: #968CA8;
+    --theme-border: #E5DFF0;
+}
