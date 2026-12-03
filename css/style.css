@@ -812,3 +812,61 @@ select:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+.cloud-letter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.cloud-letter-tab {
+    flex: 1;
+    min-width: 100px;
+    padding: 13px 16px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    color: var(--text-light);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.cloud-letter-tab:hover {
+    transform: translateY(-2px);
+}
+
+.cloud-letter-tab.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+    box-shadow: var(--shadow);
+}
+
+.cloud-letter-tab:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+#cloud-compose-panel {
+    margin-top: 20px;
+}
+
+#cloud-letters-list[hidden] {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .cloud-letter-tabs {
+        gap: 7px;
+    }
+
+    .cloud-letter-tab {
+        min-width: 0;
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+}
